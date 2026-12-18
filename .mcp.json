@@ -1,0 +1,8 @@
+{
+  "mcpServers": {
+    "bam-good-time": {
+      "type": "http",
+      "url": "https://bamgoodtime.com/api/mcp/club"
+    }
+  }
+}

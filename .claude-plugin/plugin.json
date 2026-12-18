@@ -1,0 +1,19 @@
+{
+  "name": "bam-good-time",
+  "displayName": "Bam Good Time",
+  "version": "1.0.0",
+  "description": "Run your Bam Good Time mahjong club from Claude: events, sign-ups, members, emails and refunds.",
+  "author": {
+    "name": "Bam Good Time",
+    "email": "mahjong@bamgoodtime.com",
+    "url": "https://bamgoodtime.com"
+  },
+  "homepage": "https://bamgoodtime.com",
+  "license": "MIT",
+  "keywords": ["mahjong", "club", "events", "members", "registrations"],
+  "icon": "./logo.png",
+  "documentationUrl": "https://bamgoodtime.com/faq",
+  "supportUrl": "https://bamgoodtime.com/contact",
+  "privacyPolicyUrl": "https://bamgoodtime.com/privacy",
+  "termsOfServiceUrl": "https://bamgoodtime.com/terms"
+}
