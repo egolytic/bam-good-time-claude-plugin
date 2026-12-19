@@ -1,6 +1,6 @@
 # Bam Good Time for Claude
 
-Run your Bam Good Time mahjong club from Claude: look up events and sign-ups, add members to events, mark attendance, write emails to your members, and handle refunds, all in the chat.
+Run your Bam Good Time mahjong club from Claude: look up events and sign-ups, add members to events, mark attendance and write emails to your members, all in the chat. Claude never moves money itself: for a refund or a card charge it gives you a link, and the money moves only when you, signed in to Bam Good Time, tap Confirm there.
 
 ## Who can use it
 
@@ -31,7 +31,8 @@ When Claude uses a tool, it sends that request to bamgoodtime.com, and your club
 ## Changes are logged and confirmed
 
 - Every change Claude makes is recorded in your club's Admin Log, marked with Claude's name.
-- Refunds, charges to a saved card, emails you write to members, cancelling an event, and removing someone from an event are previewed first. Claude shows you who is affected and how much money moves, and the change happens only after you confirm it in the chat.
+- Emails you write to members, cancelling an event, and removing someone from an event are previewed first. Claude shows you who is affected and what will happen, and the change happens only after you confirm it in the chat.
+- Claude never moves money itself. For a refund (Owners only), or for moving someone off a waitlist, which can charge their saved card, Claude gives you a link to bamgoodtime.com that shows exactly what will happen. The money moves only when you open the link signed in to Bam Good Time as yourself and tap Confirm there; if you are signed out, the page asks you to sign in first and brings you back. The link works once, for ten minutes, and is tied to you and to that payment. If the payment changed in the meantime, nothing moves. A refund also emails the club's Owners.
 - Adding someone to your club or to an event, or offering someone a place in a class series, happens at once, without a preview, and sends them the website's usual email.
 - Club settings, billing, staff roles and deleting things stay on the website.
 

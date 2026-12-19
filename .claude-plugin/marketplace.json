@@ -1,6 +1,6 @@
 {
   "name": "bam-good-time",
-  "description": "Bam Good Time's plugin for Claude: run your mahjong club's events, sign-ups, members, emails and refunds from the chat.",
+  "description": "Bam Good Time's plugin for Claude: run your mahjong club's events, sign-ups, members and emails from the chat. It never moves money: refunds and card charges are confirmed on bamgoodtime.com.",
   "owner": {
     "name": "Bam Good Time",
     "email": "mahjong@bamgoodtime.com"
@@ -9,7 +9,7 @@
     {
       "name": "bam-good-time",
       "source": "./",
-      "description": "Run your Bam Good Time mahjong club from Claude: events, sign-ups, members, emails and refunds."
+      "description": "Run your Bam Good Time mahjong club from Claude: events, sign-ups, members and emails. It never moves money: refunds and card charges are confirmed on bamgoodtime.com."
     }
   ]
 }

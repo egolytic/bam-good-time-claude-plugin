@@ -1,8 +1,8 @@
 {
   "name": "bam-good-time",
   "displayName": "Bam Good Time",
-  "version": "1.0.0",
-  "description": "Run your Bam Good Time mahjong club from Claude: events, sign-ups, members, emails and refunds.",
+  "version": "1.1.0",
+  "description": "Run your Bam Good Time mahjong club from Claude: events, sign-ups, members and emails. It never moves money: refunds and card charges are confirmed on bamgoodtime.com.",
   "author": {
     "name": "Bam Good Time",
     "email": "mahjong@bamgoodtime.com",
